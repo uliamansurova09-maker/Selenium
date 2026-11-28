@@ -1,3 +1,1 @@
-HEAD
-selenium==4.*
-1bcc2d26d2dbf32b48a87a9bd5bdfa2d1aa0cb9b
+﻿selenium
